@@ -1,0 +1,397 @@
+/* GENERAL */
+body{
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+h1,h2,h3,h4,h4,h5,h6{
+    font-weight: bold;
+}
+
+img{
+    max-width: 100%;
+    height: auto;
+    border: 1px solid white;
+    /* box-shadow:0 4px 8px rgba(0,0,0, 0.75); */
+    filter:drop-shadow(0 4px 8px rgba(0,0,0, 0.70));
+}
+
+section{
+    padding: 65px, 0, 80px, 0;
+}
+section, .heading{
+    text-align: center;
+    padding-bottom: 30px;
+}
+
+.divider {
+    padding-top: 30px;
+    width: 130px;
+    height: 2px;
+    margin: 0 auto 20px auto;
+    border-bottom: 3px solid #d82c2e;
+    font-weight: bold;
+}
+  
+ul{
+    list-style: none;
+}
+
+/* NAVBAR */
+.navbar{
+    background-color: #d82c2e;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    font-weight: bold;
+    border-bottom: 1px solid white;
+}
+
+.navbar-nav{
+    margin: 0 auto; /* Pour aussi centrer */
+    text-align: center;
+}
+
+.nav-link{
+    color: white !important;
+    margin: 0 6px;
+}
+
+.nav-link.active,
+.nav-link:hover{
+    background-color: #fff;
+    color: #d82c2e !important;
+}
+/* ABOUT */
+#about{
+    background-color: #d82c2e;
+}
+.profile-picture{
+    text-align: center;
+    margin: 0px auto 30px;
+    padding-top: 35px;
+}
+
+#about .heading h1{
+    color: #fff;
+    text-transform: uppercase;
+    margin-bottom: 20px;
+}
+
+#about .heading h3{
+    text-transform: uppercase;
+    margin-bottom: 20px;
+    font-size: 30px;
+}
+
+.button-1{
+    font-weight: bold;
+    color: white;
+    text-transform: uppercase;
+    border: 1px solid white;
+    padding: 18px 50px;
+    display: inline-block;
+    border-radius: 5px;
+    text-decoration: none;
+    margin-top: 20px;
+}
+.button-1:hover{
+    background: white;
+    color: #d82c2e;
+    transition: all 0.3s;
+}
+
+/* SKILLS */
+#skills{
+    padding-bottom: 85px;
+    padding-top: 30px;
+}
+#skills .heading h2{
+    padding-top: 10px;
+    font-size: 38px;
+    text-transform: uppercase;
+    color: #d82c2e;
+}
+
+
+#skills .progress{
+    height: 40px;
+    margin: 30px 20px;
+}
+
+
+#skills .progress:last-child{
+    margin-bottom: 0px;
+}
+
+#skills .progress-bar{
+    background-color: #d82c2e;
+}
+#skills .progress-bar h5{
+    text-shadow: 1px 1px 1px black;
+    margin-bottom: 3px;
+    text-align: center;
+}
+
+
+/* EXPERIENCES */
+#experiences{
+    background-color: #d82c2e;
+    padding-top: 20px;
+}
+
+#experiences .heading h2{
+    padding-top: 10px;
+    font-size: 38px;
+    text-transform: uppercase;
+    color: white;
+}
+#experiences .divider {
+    padding-top: 30px;
+    width: 130px; 
+    height: 2px;
+    margin: 0 auto 20px auto;
+    border-bottom: 3px solid white;
+    font-weight: bold;
+}
+
+.timeline{
+    padding: 30px 10px;
+    position: relative;
+}
+
+/* Ce bout de code trace une ligne verticale du haut vert le bat */
+/* Le before et le content joue un role essentiel ici dans le cadre du positionnement exact de la barre*/
+.timeline:before{
+    content: " ";
+    top: 0;
+    bottom: 0;
+    position: absolute;
+    width: 5px;
+    background-color: #333;
+    left: 50%;
+    margin-left: -2.5px;
+}
+.timeline > li{
+    margin-bottom: 20px;
+    position: relative;
+}
+.timeline > li:before,
+.timeline > li:after{
+    content: " ";
+    display: table;
+}
+.timeline > li:after{
+    clear: both;
+}
+.timeline li .timeline-badge{
+    color: #d82c2e;
+    width: 50px;
+    line-height: 50px;
+    font-size: 20px;
+    text-align: center;
+    position: absolute;
+    top: 16px;
+    left: 50%;
+    margin-left: -25px;
+    background-color: #ddd;
+    border-radius: 50%;
+}
+/* .timeline-panel-container{
+    width: 50px;
+    float: left;
+}
+.timeline-panel-container-inverted{
+    width: 50px;
+    float: right;
+} */
+
+.timeline-panel-container,
+.timeline-panel-container-inverted {
+    width: 45%;           /* suffisant pour des phrases normales */
+    float: left;          /* ou right pour la version inversée */
+    padding: 10px 15px;
+    box-sizing: border-box; /* pour éviter que le padding ne dépasse la largeur */
+    word-wrap: break-word;  /* évite débordement de longs mots */
+    text-align: left;
+}
+.timeline-panel-container-inverted {
+    float: right;
+}
+.timeline-panel{
+    width: 90%;
+    float: right;
+    margin-right: 40px;
+    border: 1px solid #d4d4d4;
+    border-radius: 7px;
+    padding: 20px 25px;
+    position: relative;
+    box-shadow: 0 1px 6px rgba(0, 0, 0, 0.175);
+    background-color: #fff;
+}
+/* .timeline-panel-container-inverted .timeline-panel{
+    float: left;
+    margin-left: 40px;
+} */
+.timeline-panel:after{
+    position: absolute;
+    top: 27px;
+    right: -14px;
+    font-display: inline-block;
+    border-top: 14px solid transparent;
+    border-left: 14px solid #fff;
+    border-right: 0 solid #fff;
+    border-bottom: 14px solid transparent;
+    content: " ";
+}
+.timeline-panel-container-inverted .timeline-panel:after{
+    border-left-width: 0;
+    border-right-width: 14px;
+    left: -14px;
+    right: auto;
+}
+.timeline-heading h3{
+    margin-top: 5px;
+    font-size: 20px;
+}
+.timeline-heading h4{
+    color: #d82c2e;
+}
+
+/* EDUCATION */
+
+#education .heading h2{
+    text-transform: uppercase;
+    color: #d82c2e;
+    margin: 15px 0px;
+}
+.education-block{
+    width: 90%;
+    margin: 0 auto;
+    text-align: center;
+    padding: 30px;
+    background-color: #e9e9e9;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    margin-bottom: 20px;
+}
+.education-block h5{
+    color: #888;
+    font-size: 15px;
+    margin-bottom: 15px;
+}
+.education-block span{
+    font-size: 35px;
+}
+.education-block h3{
+    color: #d82c2e;
+    margin: 15px 0px;
+}
+.education-block h4{
+   margin-bottom: 20px;
+   font-weight: normal;
+   padding-bottom: 10px;
+}
+
+#education .divider {
+    padding-top: 30px;
+    width: 130px; 
+    height: 2px;
+    margin: 0 auto 20px auto;
+    border-bottom: 3px solid #d82c2e;
+    font-weight: bold;
+}
+
+/* LANGUE */
+#langue{
+    padding-bottom: 85px;
+    padding-top: 30px;
+    background-color: #ccc;
+    margin-bottom: 40px;
+}
+#langue .heading h2{
+    padding-top: 10px;
+    font-size: 38px;
+    text-transform: uppercase;
+    color: #d82c2e;
+}
+
+
+#langue .progress{
+    height: 40px;
+    margin: 30px 20px;
+}
+
+#langue .progress-bar{
+   background-color: #d82c2e;
+}
+/* PORTFOLIO */
+#portfolio{
+    background-color: #d82c2e;
+
+}
+#portfolio .heading h2{
+    padding-top: 10px;
+    font-size: 38px;
+    text-transform: uppercase;
+    color: white;
+}
+#portfolio .divider {
+    padding-top: 45px;
+    width: 130px; 
+    height: 2px;
+    margin: 0 auto 20px auto;
+    border-bottom: 3px solid white;
+    font-weight: bold;
+}
+#portfolio img{
+    width: 100%;
+    height: 100%;
+    filter: grayscale(100%);
+    -webkit-filter: grayscale(100%);
+}
+#portfolio img:hover{
+    filter: none;
+    -webkit-filter: none;
+}
+#portfolio .col-md-4{
+    margin-bottom: 20px;
+}
+
+/* RECOMMANDATIONS */
+#recomendations .heading h2{
+    padding-top: 10px;
+    font-size: 38px;
+    text-transform: uppercase;
+    color:  #d82c2e;
+}
+
+#carouselExampleDark .carousel-item h3{
+    font-family: Arial, Helvetica, sans-serif;
+    color:  #d82c2e;
+    font-weight: bold;
+    text-align: center;
+}
+#carouselExampleDark .carousel-item{
+    padding: 30px 30px 90px;
+}
+
+/* FOOTER */
+footer{
+    background-color: #333;
+    padding-top: 20px;
+    padding-bottom: 20px;
+}
+footer span{
+    color:  #d82c2e;
+    font-size: 25px;
+    line-height: 35px; /* ça c'est ne pas deboder en cas d'un hover */
+}
+footer span:hover{
+    font-size: 30px;
+}
+footer h5{
+    color:  #fff;
+    font-size: 20px;
+    font-weight: normal;
+    padding-top: 15px;
+}
+
